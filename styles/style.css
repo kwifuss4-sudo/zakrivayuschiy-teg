@@ -22,3 +22,28 @@
   background-attachment: fixed;
 }
 
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  inline-size: var(--content-inline-size);
+  margin: 100px auto;
+  padding: clamp(7.5rem, 7.1479rem + 1.5023vw, 8.5rem) 0;
+  border: 2px solid var(--accent-color);
+  font-family: var(--accent-font), fantasy;
+  text-transform: uppercase;
+  background-color: var(--bg-color);
+}
+
+.header__logo {
+  font-size: clamp(3.0625rem, 2.7104rem + 1.5023vw, 4.0625rem);
+  line-height: 1;
+  text-decoration: none;
+}
+
+.header__title {
+  font-size: clamp(0.875rem, 0.6769rem + 0.8451vw, 1.4375rem);
+  line-height: 1;
+}
+
