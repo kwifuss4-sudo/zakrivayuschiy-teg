@@ -1,1 +1,1 @@
-https://github.com/kwifuss4-sudo/zakrivayuschiy-teg
+https://kwifuss4-sudo.github.io/zakrivayuschiy-teg/
